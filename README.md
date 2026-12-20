@@ -6,7 +6,7 @@
 
 ## 主打项目
 
-### [米游鱼舱 MiyouCabin](https://github.com/little-yuxi/miyoucabin) · [官网](http://47.108.51.246/)
+### [小鱼机器人 XiaoyuBot](https://github.com/little-yuxi/xiaoyu-bot) · [官网](http://47.108.51.246/)
 
 **米游游戏插件优先的开源 QQ 群插件平台**，可自托管，Apache-2.0。
 
@@ -16,7 +16,7 @@
 - OneBot 11 / NapCat 适配器；不强制 AI 或 DSH，但两者都可接
 - sha256 更新清单、原子切换与回滚；`0` 个运行时 npm 依赖、无需数据库
 
-最新版本：[v0.2.0 开源预览版](https://github.com/little-yuxi/miyoucabin/releases/tag/v0.2.0)
+最新版本：[v0.3.0 开源预览版](https://github.com/little-yuxi/xiaoyu-bot/releases/tag/v0.3.0)
 
 ## 其他项目与开源贡献
 
