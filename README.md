@@ -6,17 +6,17 @@
 
 ## 主打项目
 
-### [鱼舱 YuCabin](https://github.com/little-yuxi/yucabin) · [官网](http://47.108.51.246/)
+### [米游鱼舱 MiyouCabin](https://github.com/little-yuxi/miyoucabin) · [官网](http://47.108.51.246/)
 
-可自托管、插件化的 QQ 群生活助理平台，Apache-2.0。
+**米游游戏插件优先的开源 QQ 群插件平台**，可自托管，Apache-2.0。
 
+- 重点服务米哈游系游戏（原神 / 崩坏：星穹铁道 / 绝区零）：签到、抽卡记录、图鉴、卡片与推送路线；其他游戏欢迎社区按插件接口扩展
 - 内置可爱网页控制台 `/console/`，支持安装为 PWA，手机浏览器也能用
 - 插件化菜单、骰子、素材图鉴；自带定时调度、启停/卸载、权限校验
 - OneBot 11 / NapCat 适配器；不强制 AI 或 DSH，但两者都可接
 - sha256 更新清单、原子切换与回滚；`0` 个运行时 npm 依赖、无需数据库
-- 官方路线重点迁移米哈游系游戏插件（原神 / 崩坏：星穹铁道 / 绝区零），其他游戏欢迎社区按插件 API 实现
 
-最新版本：[v0.1.1 开源预览版](https://github.com/little-yuxi/yucabin/releases/tag/v0.1.1)
+最新版本：[v0.2.0 开源预览版](https://github.com/little-yuxi/miyoucabin/releases/tag/v0.2.0)
 
 ## 其他项目与开源贡献
 
